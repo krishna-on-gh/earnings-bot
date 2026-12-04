@@ -150,7 +150,12 @@
     "validated": false,
     "executed": false,
     "scan_date": "2026-12-03",
-    "notes": []
+    "notes": [],
+    "validation_notes": [
+      "Entry window closed (4d late). Entry date was 2026-11-30 (3 trading days before earnings 2026-12-03)."
+    ],
+    "disqualified": true,
+    "disqualified_reason": "entry_window_closed"
   },
   {
     "id": "ea9cae6e",
@@ -228,7 +233,12 @@
     "validated": false,
     "executed": false,
     "scan_date": "2026-12-03",
-    "notes": []
+    "notes": [],
+    "validation_notes": [
+      "Entry window closed (1d late). Entry date was 2026-12-03 (3 trading days before earnings 2026-12-08)."
+    ],
+    "disqualified": true,
+    "disqualified_reason": "entry_window_closed"
   },
   {
     "id": "80d8f7b4",
@@ -248,10 +258,13 @@
     "trade_type": "put",
     "position_size": 10000,
     "current_price": 217.81,
-    "validated": false,
+    "validated": true,
     "executed": false,
     "scan_date": "2026-12-03",
-    "notes": []
+    "notes": [],
+    "validation_notes": [],
+    "validated_date": "2026-12-04",
+    "disqualified": false
   },
   {
     "id": "f29a370f",
@@ -271,9 +284,12 @@
     "trade_type": "put",
     "position_size": 10000,
     "current_price": 23.62,
-    "validated": false,
+    "validated": true,
     "executed": false,
     "scan_date": "2026-12-03",
-    "notes": []
+    "notes": [],
+    "validation_notes": [],
+    "validated_date": "2026-12-04",
+    "disqualified": false
   }
 ]
