@@ -122,7 +122,12 @@
     "validated": false,
     "executed": false,
     "scan_date": "2026-12-08",
-    "notes": []
+    "notes": [],
+    "validation_notes": [
+      "Entry window closed (6d late). Entry date was 2026-12-03 (3 trading days before earnings 2026-12-08)."
+    ],
+    "disqualified": true,
+    "disqualified_reason": "entry_window_closed"
   },
   {
     "id": "0aaf4d00",
@@ -145,7 +150,12 @@
     "validated": false,
     "executed": false,
     "scan_date": "2026-12-08",
-    "notes": []
+    "notes": [],
+    "validation_notes": [
+      "Entry window closed (5d late). Entry date was 2026-12-04 (3 trading days before earnings 2026-12-09)."
+    ],
+    "disqualified": true,
+    "disqualified_reason": "entry_window_closed"
   },
   {
     "id": "998f0325",
@@ -168,6 +178,11 @@
     "validated": false,
     "executed": false,
     "scan_date": "2026-12-08",
-    "notes": []
+    "notes": [],
+    "validation_notes": [
+      "Entry window closed (5d late). Entry date was 2026-12-04 (3 trading days before earnings 2026-12-09)."
+    ],
+    "disqualified": true,
+    "disqualified_reason": "entry_window_closed"
   }
 ]
