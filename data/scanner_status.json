@@ -1,10 +1,11 @@
 {
-  "last_run": "2026-12-13T22:19:28.768161-05:00",
+  "last_run": "2026-12-15T22:21:13.110129-05:00",
   "status": "ok",
   "universe_size": 483,
-  "earnings_candidates": 2,
+  "earnings_candidates": 3,
   "candidates": [
     "NDSN",
+    "CTAS",
     "PAYX"
   ],
   "recommendations_found": 0,
